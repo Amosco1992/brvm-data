@@ -1237,22 +1237,21 @@
    },
    "ratios": {},
    "serie": {
-    "exercices": 4,
+    "exercices": 3,
     "suffisant": true,
-    "de": 2022,
+    "de": 2023,
     "a": 2025,
     "croissance_ca_pct": 8.4,
-    "croissance_resultat_pct": 8.5,
-    "croissance_capitaux_propres_pct": 3.8,
+    "croissance_resultat_pct": 6.8,
+    "croissance_capitaux_propres_pct": 3.4,
     "marges": {
      "2023": 4.5,
      "2024": 4.0,
      "2025": 4.3
     },
     "marge_derniere": 4.3,
-    "marge_tendance": null,
+    "marge_tendance": -0.2,
     "roes": {
-     "2022": 26.8,
      "2023": 28.7,
      "2024": 26.5,
      "2025": 30.7
@@ -3142,6 +3141,15 @@
     "ticker": "SGBC"
    },
    {
+    "date": "2025-09-15",
+    "titre": "SOCIETE GENERALE CÔTE D&#039;IVOIRE : Notation financière",
+    "rubrique": "notation",
+    "type": "notation",
+    "important": true,
+    "url": "https://www.brvm.org/sites/default/files/20250915_-_notation_financiere_-_societe_generale_ci.pdf",
+    "ticker": "SGBC"
+   },
+   {
     "date": "2024-07-05",
     "titre": "SOCIETE GENERALE CI : Communiqué - Changement important dans la direction",
     "rubrique": "dirigeant",
@@ -3685,15 +3693,6 @@
   "annonces": [
    {
     "date": "2026-05-20",
-    "titre": "SOLIBRA CI : Avis de convocation - Assemblée Générale Ordinaire",
-    "rubrique": "assemblee",
-    "type": "assemblee",
-    "important": false,
-    "url": "https://www.brvm.org/sites/default/files/20260519_-_avis_de_convocation_-_assemblee_generale_ordinaire_-_solibra_ci.pdf",
-    "ticker": "SLBC"
-   },
-   {
-    "date": "2026-05-20",
     "titre": "SOLIBRA CI : Pouvoir - Assemblée Générale Ordinaire",
     "rubrique": "assemblee",
     "type": "assemblee",
@@ -3708,6 +3707,15 @@
     "type": "assemblee",
     "important": false,
     "url": "https://www.brvm.org/sites/default/files/20260519_-_formulaire_de_vote_par_correspondance_-_assemblee_generale_ordinaire_-_solibra_ci.pdf",
+    "ticker": "SLBC"
+   },
+   {
+    "date": "2026-05-20",
+    "titre": "SOLIBRA CI : Avis de convocation - Assemblée Générale Ordinaire",
+    "rubrique": "assemblee",
+    "type": "assemblee",
+    "important": false,
+    "url": "https://www.brvm.org/sites/default/files/20260519_-_avis_de_convocation_-_assemblee_generale_ordinaire_-_solibra_ci.pdf",
     "ticker": "SLBC"
    },
    {
@@ -5445,15 +5453,6 @@
     "type": "notation",
     "important": true,
     "url": "https://www.brvm.org/sites/default/files/20260826_-_notation_financiere_-_coris_bank_international_bf.pdf",
-    "ticker": "CBIBF"
-   },
-   {
-    "date": "2025-09-15",
-    "titre": "CORIS BANK INTERNATIONAL BURKINA FASO : Notation financière",
-    "rubrique": "notation",
-    "type": "notation",
-    "important": true,
-    "url": "https://www.brvm.org/sites/default/files/20250915_-_notation_financiere_-_coris_bank_international_bf.pdf",
     "ticker": "CBIBF"
    },
    {
