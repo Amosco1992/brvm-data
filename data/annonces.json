@@ -1,21 +1,21 @@
 [
  {
   "date": "2026-12-18",
-  "titre": "NSIA BANQUE CI : Notation Financière",
-  "rubrique": "notation",
-  "type": "notation",
-  "important": true,
-  "url": "https://www.brvm.org/sites/default/files/20261215_-_notation_financiere_-_nsia_banque_ci.pdf",
-  "ticker": "NSBC"
- },
- {
-  "date": "2026-12-18",
   "titre": "SMB CI : Notation Financière",
   "rubrique": "notation",
   "type": "notation",
   "important": true,
   "url": "https://www.brvm.org/sites/default/files/20261215_-_notation_financiere_-_smb_ci.pdf",
   "ticker": "SMBC"
+ },
+ {
+  "date": "2026-12-18",
+  "titre": "NSIA BANQUE CI : Notation Financière",
+  "rubrique": "notation",
+  "type": "notation",
+  "important": true,
+  "url": "https://www.brvm.org/sites/default/files/20261215_-_notation_financiere_-_nsia_banque_ci.pdf",
+  "ticker": "NSBC"
  },
  {
   "date": "2026-12-18",
@@ -55,15 +55,6 @@
  },
  {
   "date": "2026-12-01",
-  "titre": "Communiqué - Déclaration de franchissement de seuil UNILEVER CI - ASPIRATION HOLDING LIMITED",
-  "rubrique": "communique",
-  "type": "seuil",
-  "important": true,
-  "url": "https://www.brvm.org/sites/default/files/20261130_-_communique_-_declarations_de_franchissement_de_seuil_unilever_ci_-_aspiration_holding_limited.pdf",
-  "ticker": "UNLC"
- },
- {
-  "date": "2026-12-01",
   "titre": "Communiqué - Déclaration de franchissement de seuil UNILEVER CI - UNILEVER OVERSEAS HOLDINGS LIMITED",
   "rubrique": "communique",
   "type": "seuil",
@@ -87,6 +78,15 @@
   "type": "seuil",
   "important": true,
   "url": "https://www.brvm.org/sites/default/files/20261130_-_communique_-_declarations_de_franchissement_de_seuil_unilever_ci_-_ambition_international_limited_1.pdf",
+  "ticker": "UNLC"
+ },
+ {
+  "date": "2026-12-01",
+  "titre": "Communiqué - Déclaration de franchissement de seuil UNILEVER CI - ASPIRATION HOLDING LIMITED",
+  "rubrique": "communique",
+  "type": "seuil",
+  "important": true,
+  "url": "https://www.brvm.org/sites/default/files/20261130_-_communique_-_declarations_de_franchissement_de_seuil_unilever_ci_-_aspiration_holding_limited.pdf",
   "ticker": "UNLC"
  },
  {
@@ -145,6 +145,15 @@
  },
  {
   "date": "2026-10-23",
+  "titre": "LNB BN : Notation Financière",
+  "rubrique": "notation",
+  "type": "notation",
+  "important": true,
+  "url": "https://www.brvm.org/sites/default/files/20261022_-_notation_financiere_-_lnb_bn.pdf",
+  "ticker": null
+ },
+ {
+  "date": "2026-10-23",
   "titre": "ECOBANK CI : Notation Financière",
   "rubrique": "notation",
   "type": "notation",
@@ -160,15 +169,6 @@
   "important": true,
   "url": "https://www.brvm.org/sites/default/files/20261022_-_notation_financiere_-_bernabe_ci.pdf",
   "ticker": "BNBC"
- },
- {
-  "date": "2026-10-23",
-  "titre": "LNB BN : Notation Financière",
-  "rubrique": "notation",
-  "type": "notation",
-  "important": true,
-  "url": "https://www.brvm.org/sites/default/files/20261022_-_notation_financiere_-_lnb_bn.pdf",
-  "ticker": null
  },
  {
   "date": "2026-10-15",
@@ -604,21 +604,21 @@
  },
  {
   "date": "2026-06-13",
-  "titre": "LNB BN : Avis de convocation - Assemblée Générale Ordinaire",
-  "rubrique": "assemblee",
-  "type": "assemblee",
-  "important": false,
-  "url": "https://www.brvm.org/sites/default/files/20260612_-_avis_de_convocation_-_assemblee_generale_ordinaire_-_lnb_bn.pdf",
-  "ticker": null
- },
- {
-  "date": "2026-06-13",
   "titre": "BIIC BN : Avis de convocation - Assemblée Générale Ordinaire",
   "rubrique": "assemblee",
   "type": "assemblee",
   "important": false,
   "url": "https://www.brvm.org/sites/default/files/20260612_-_avis_de_convocation_-_assemblee_generale_ordinaire_-_biic_bn.pdf",
   "ticker": "BICB"
+ },
+ {
+  "date": "2026-06-13",
+  "titre": "LNB BN : Avis de convocation - Assemblée Générale Ordinaire",
+  "rubrique": "assemblee",
+  "type": "assemblee",
+  "important": false,
+  "url": "https://www.brvm.org/sites/default/files/20260612_-_avis_de_convocation_-_assemblee_generale_ordinaire_-_lnb_bn.pdf",
+  "ticker": null
  },
  {
   "date": "2026-06-12",
@@ -820,15 +820,6 @@
  },
  {
   "date": "2026-05-05",
-  "titre": "SITAB CI : Notation Financière",
-  "rubrique": "notation",
-  "type": "notation",
-  "important": true,
-  "url": "https://www.brvm.org/sites/default/files/fiche_de_notation_-_sitab_2025.pdf",
-  "ticker": "STBC"
- },
- {
-  "date": "2026-05-05",
   "titre": "ORAGROUP TG : Notation Financière",
   "rubrique": "notation",
   "type": "notation",
@@ -844,6 +835,15 @@
   "important": true,
   "url": "https://www.brvm.org/sites/default/files/fiche_de_notation-_erium_ci_-_2025.pdf",
   "ticker": null
+ },
+ {
+  "date": "2026-05-05",
+  "titre": "SITAB CI : Notation Financière",
+  "rubrique": "notation",
+  "type": "notation",
+  "important": true,
+  "url": "https://www.brvm.org/sites/default/files/fiche_de_notation_-_sitab_2025.pdf",
+  "ticker": "STBC"
  },
  {
   "date": "2026-05-05",
@@ -1144,15 +1144,6 @@
  },
  {
   "date": "2025-12-30",
-  "titre": "ONATEL BURKINA FASO : Notation Financière",
-  "rubrique": "notation",
-  "type": "notation",
-  "important": true,
-  "url": "https://www.brvm.org/sites/default/files/20251230_-_notation_financiere_-_onatel_bf.pdf",
-  "ticker": null
- },
- {
-  "date": "2025-12-30",
   "titre": "SERVAIR ABIDJAN CI : Notation Financière",
   "rubrique": "notation",
   "type": "notation",
@@ -1185,6 +1176,15 @@
   "type": "notation",
   "important": true,
   "url": "https://www.brvm.org/sites/default/files/20251230_-_notation_financiere_-_totalenergies_marketing_sn.pdf",
+  "ticker": null
+ },
+ {
+  "date": "2025-12-30",
+  "titre": "ONATEL BURKINA FASO : Notation Financière",
+  "rubrique": "notation",
+  "type": "notation",
+  "important": true,
+  "url": "https://www.brvm.org/sites/default/files/20251230_-_notation_financiere_-_onatel_bf.pdf",
   "ticker": null
  },
  {
@@ -2134,20 +2134,20 @@
  },
  {
   "date": "2012-03-02",
-  "titre": "Franchissement de seuil - VIVO ENERGY CI - Exercice 2012 (SHELL CI)",
-  "rubrique": "seuil",
-  "type": "seuil",
-  "important": true,
-  "url": "https://www.brvm.org/sites/default/files/20120302_-_fs_-_vivo_energy_ci_-_exercice_2012_shell_ci.pdf",
-  "ticker": "SHEC"
- },
- {
-  "date": "2012-03-02",
   "titre": "Franchissement de seuil - VIVO ENERGY CI - Exercice 2012",
   "rubrique": "seuil",
   "type": "seuil",
   "important": true,
   "url": "https://www.brvm.org/sites/default/files/20120302_-_fs_-_vivo_energy_ci_-_exercice_2012.pdf",
+  "ticker": "SHEC"
+ },
+ {
+  "date": "2012-03-02",
+  "titre": "Franchissement de seuil - VIVO ENERGY CI - Exercice 2012 (SHELL CI)",
+  "rubrique": "seuil",
+  "type": "seuil",
+  "important": true,
+  "url": "https://www.brvm.org/sites/default/files/20120302_-_fs_-_vivo_energy_ci_-_exercice_2012_shell_ci.pdf",
   "ticker": "SHEC"
  },
  {
