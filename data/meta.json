@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-29T01:19:12+00:00",
+ "genere_le": "2026-12-29T22:54:38+00:00",
  "sources": {
   "cours": {
    "tickers_attendus": 47,
@@ -86,8 +86,8 @@
    "etat": "degrade"
   },
   "annonces": {
-   "total": 253,
-   "rattachees": 192,
+   "total": 255,
+   "rattachees": 194,
    "rubriques_en_echec": [
     "permanente"
    ],
