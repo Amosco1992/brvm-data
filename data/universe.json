@@ -9,7 +9,7 @@
   "cours": 3930.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-06-08",
@@ -34,7 +34,7 @@
    "dernier_montant_net": 124.0,
    "derniere_date_paiement": "2026-09-30",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 7,
+   "exercices_payes_10a": 6,
    "exercices_consecutifs": 1,
    "baisses": [
     {
@@ -151,7 +151,7 @@
   "cours": 31675.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2020-11-23",
@@ -176,7 +176,7 @@
    "dernier_montant_net": 1315.0,
    "derniere_date_paiement": "2026-07-06",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 9,
+   "exercices_payes_10a": 8,
    "exercices_consecutifs": 6,
    "baisses": [
     {
@@ -333,7 +333,7 @@
   "cours": 2000.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-03-01",
@@ -358,7 +358,7 @@
    "dernier_montant_net": 150.0,
    "derniere_date_paiement": "2023-07-24",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 4,
+   "exercices_payes_10a": 3,
    "exercices_consecutifs": 1,
    "baisses": [
     {
@@ -497,7 +497,7 @@
   "cours": 11805.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-06-28",
@@ -522,7 +522,7 @@
    "dernier_montant_net": 469.0,
    "derniere_date_paiement": "2025-05-20",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 9,
+   "exercices_payes_10a": 8,
    "exercices_consecutifs": 9,
    "baisses": [
     {
@@ -681,7 +681,7 @@
   "cours": 3405.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-04-26",
@@ -706,7 +706,7 @@
    "dernier_montant_net": 128.1,
    "derniere_date_paiement": "2025-06-02",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 9,
+   "exercices_payes_10a": 8,
    "exercices_consecutifs": 10,
    "baisses": [
     {
@@ -840,7 +840,7 @@
   "cours": 1630.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-06-16",
@@ -865,7 +865,7 @@
    "dernier_montant_net": 63.0,
    "derniere_date_paiement": "2026-08-14",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 9,
+   "exercices_payes_10a": 8,
    "exercices_consecutifs": 3,
    "baisses": [
     {
@@ -1011,7 +1011,7 @@
   "cours": 6450.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-07-01",
@@ -1036,7 +1036,7 @@
    "dernier_montant_net": 234.0,
    "derniere_date_paiement": "2026-07-28",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 10,
+   "exercices_payes_10a": 9,
    "exercices_consecutifs": 11,
    "baisses": [
     {
@@ -1265,7 +1265,7 @@
   "cours": 16995.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-07-01",
@@ -1448,7 +1448,7 @@
   "cours": 2090.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-06-07",
@@ -1473,7 +1473,7 @@
    "dernier_montant_net": 1320.0,
    "derniere_date_paiement": "2025-09-30",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 7,
+   "exercices_payes_10a": 6,
    "exercices_consecutifs": 2,
    "baisses": [
     {
@@ -1635,7 +1635,7 @@
   "cours": 2490.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-01-25",
@@ -1727,7 +1727,7 @@
   "cours": 24500.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-06-21",
@@ -1834,15 +1834,6 @@
     "ticker": "NSBC"
    },
    {
-    "date": "2026-07-14",
-    "titre": "NSIA BANQUE CI : Communiqué",
-    "rubrique": "communique",
-    "type": "autre",
-    "important": false,
-    "url": "https://www.brvm.org/sites/default/files/20260713_-_communique_-_nsia_banque_ci.pdf",
-    "ticker": "NSBC"
-   },
-   {
     "date": "2026-06-12",
     "titre": "NSIA BANQUE CI : Avis de convocation et Projet de résolutions - Assemblée Générale Ordinaire",
     "rubrique": "assemblee",
@@ -1926,7 +1917,7 @@
   "cours": 16000.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-06-10",
@@ -2052,7 +2043,7 @@
   "cours": 22200.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 923,
   "premiere_seance": "2022-12-30",
@@ -2138,7 +2129,7 @@
   "cours": 8390.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-06-24",
@@ -2163,7 +2154,7 @@
    "dernier_montant_net": 501.596,
    "derniere_date_paiement": "2026-06-29",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 8,
+   "exercices_payes_10a": 7,
    "exercices_consecutifs": 6,
    "baisses": [
     {
@@ -2244,20 +2235,20 @@
   "annonces": [
    {
     "date": "2023-10-30",
-    "titre": "PALM CI : Communiqué - Changement important dans la direction",
-    "rubrique": "dirigeant",
-    "type": "autre",
-    "important": false,
-    "url": "https://www.brvm.org/sites/default/files/20231030_-_communique_-_changement_important_dans_la_direction_-_palm_ci.pdf",
-    "ticker": "PALC"
-   },
-   {
-    "date": "2023-10-30",
     "titre": "PALM CI : Communiqué - Changement de dirigeant",
     "rubrique": "dirigeant",
     "type": "dirigeant",
     "important": true,
     "url": "https://www.brvm.org/sites/default/files/20231030_-_communique_-_changement_de_dirigeant_-_palm_ci.pdf",
+    "ticker": "PALC"
+   },
+   {
+    "date": "2023-10-30",
+    "titre": "PALM CI : Communiqué - Changement important dans la direction",
+    "rubrique": "dirigeant",
+    "type": "autre",
+    "important": false,
+    "url": "https://www.brvm.org/sites/default/files/20231030_-_communique_-_changement_important_dans_la_direction_-_palm_ci.pdf",
     "ticker": "PALC"
    },
    {
@@ -2295,6 +2286,15 @@
     "important": true,
     "url": "https://www.brvm.org/sites/default/files/20090212_-_fs_-_palm_ci_-_exercice_2009_ph_ci_1.pdf",
     "ticker": "PALC"
+   },
+   {
+    "date": "2009-02-12",
+    "titre": "Franchissement de seuil - PALM CI - Exercice 2009 (PH CI) (2)",
+    "rubrique": "seuil",
+    "type": "seuil",
+    "important": true,
+    "url": "https://www.brvm.org/sites/default/files/20090212_-_fs_-_palm_ci_-_exercice_2009_ph_ci_2.pdf",
+    "ticker": "PALC"
    }
   ]
  },
@@ -2308,7 +2308,7 @@
   "cours": 4305.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-02-23",
@@ -2333,7 +2333,7 @@
    "dernier_montant_net": 209.0,
    "derniere_date_paiement": "2026-10-23",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 10,
+   "exercices_payes_10a": 9,
    "exercices_consecutifs": 10,
    "baisses": [
     {
@@ -2472,7 +2472,7 @@
   "cours": 4980.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2018-12-10",
@@ -2552,7 +2552,7 @@
   "cours": 3085.0,
   "date_cours": "2026-09-15",
   "source_cours": "archive",
-  "seances_ecoulees": 77,
+  "seances_ecoulees": 78,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-06-22",
@@ -2577,7 +2577,7 @@
    "dernier_montant_net": 18.0,
    "derniere_date_paiement": "2021-08-20",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 3,
+   "exercices_payes_10a": 2,
    "exercices_consecutifs": 1,
    "baisses": [
     {
@@ -2659,7 +2659,7 @@
   "cours": 12485.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-06-25",
@@ -2684,7 +2684,7 @@
    "dernier_montant_net": 525.0,
    "derniere_date_paiement": "2026-09-16",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 10,
+   "exercices_payes_10a": 9,
    "exercices_consecutifs": 10,
    "baisses": [
     {
@@ -2803,20 +2803,20 @@
    },
    {
     "date": "2011-06-21",
-    "titre": "Franchissement de seuil - SODE CI - Exercice 2011 (2)",
-    "rubrique": "seuil",
-    "type": "seuil",
-    "important": true,
-    "url": "https://www.brvm.org/sites/default/files/20110621_-_fs_-_sode_ci_-_exercice_2011_2.pdf",
-    "ticker": "SDCC"
-   },
-   {
-    "date": "2011-06-21",
     "titre": "Franchissement de seuil - SODE CI - Exercice 2011 (1)",
     "rubrique": "seuil",
     "type": "seuil",
     "important": true,
     "url": "https://www.brvm.org/sites/default/files/20110621_-_fs_-_sode_ci_-_exercice_2011_1.pdf",
+    "ticker": "SDCC"
+   },
+   {
+    "date": "2011-06-21",
+    "titre": "Franchissement de seuil - SODE CI - Exercice 2011 (2)",
+    "rubrique": "seuil",
+    "type": "seuil",
+    "important": true,
+    "url": "https://www.brvm.org/sites/default/files/20110621_-_fs_-_sode_ci_-_exercice_2011_2.pdf",
     "ticker": "SDCC"
    }
   ]
@@ -2831,7 +2831,7 @@
   "cours": 2910.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-06-24",
@@ -2856,7 +2856,7 @@
    "dernier_montant_net": 92.0,
    "derniere_date_paiement": "2026-10-27",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 9,
+   "exercices_payes_10a": 8,
    "exercices_consecutifs": 8,
    "baisses": [
     {
@@ -2947,7 +2947,7 @@
   "cours": 1495.0,
   "date_cours": "2026-09-15",
   "source_cours": "archive",
-  "seances_ecoulees": 77,
+  "seances_ecoulees": 78,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2017-02-13",
@@ -2972,7 +2972,7 @@
    "dernier_montant_net": 24.0,
    "derniere_date_paiement": "2021-12-28",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 2,
+   "exercices_payes_10a": 1,
    "exercices_consecutifs": 1,
    "baisses": [],
    "nb_baisses": 0,
@@ -3016,7 +3016,7 @@
   "cours": 38900.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-06-29",
@@ -3041,7 +3041,7 @@
    "dernier_montant_net": 2606.0,
    "derniere_date_paiement": "2026-08-24",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 9,
+   "exercices_payes_10a": 8,
    "exercices_consecutifs": 2,
    "baisses": [
     {
@@ -3152,7 +3152,7 @@
   "cours": 2760.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-06-29",
@@ -3177,7 +3177,7 @@
    "dernier_montant_net": 96.67,
    "derniere_date_paiement": "2026-09-25",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 9,
+   "exercices_payes_10a": 8,
    "exercices_consecutifs": 5,
    "baisses": [
     {
@@ -3287,20 +3287,20 @@
    },
    {
     "date": "2012-03-02",
-    "titre": "Franchissement de seuil - VIVO ENERGY CI - Exercice 2012 (SHELL CI)",
-    "rubrique": "seuil",
-    "type": "seuil",
-    "important": true,
-    "url": "https://www.brvm.org/sites/default/files/20120302_-_fs_-_vivo_energy_ci_-_exercice_2012_shell_ci.pdf",
-    "ticker": "SHEC"
-   },
-   {
-    "date": "2012-03-02",
     "titre": "Franchissement de seuil - VIVO ENERGY CI - Exercice 2012",
     "rubrique": "seuil",
     "type": "seuil",
     "important": true,
     "url": "https://www.brvm.org/sites/default/files/20120302_-_fs_-_vivo_energy_ci_-_exercice_2012.pdf",
+    "ticker": "SHEC"
+   },
+   {
+    "date": "2012-03-02",
+    "titre": "Franchissement de seuil - VIVO ENERGY CI - Exercice 2012 (SHELL CI)",
+    "rubrique": "seuil",
+    "type": "seuil",
+    "important": true,
+    "url": "https://www.brvm.org/sites/default/files/20120302_-_fs_-_vivo_energy_ci_-_exercice_2012_shell_ci.pdf",
     "ticker": "SHEC"
    }
   ]
@@ -3315,7 +3315,7 @@
   "cours": 9185.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-07-01",
@@ -3340,7 +3340,7 @@
    "dernier_montant_net": 425.0,
    "derniere_date_paiement": "2026-07-31",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 10,
+   "exercices_payes_10a": 9,
    "exercices_consecutifs": 10,
    "baisses": [
     {
@@ -3432,7 +3432,7 @@
   "cours": 8400.0,
   "date_cours": "2026-09-15",
   "source_cours": "archive",
-  "seances_ecoulees": 77,
+  "seances_ecoulees": 78,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2015-10-06",
@@ -3485,7 +3485,7 @@
   "cours": 2175.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-04-16",
@@ -3510,7 +3510,7 @@
    "dernier_montant_net": 630.0,
    "derniere_date_paiement": "2017-09-29",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 1,
+   "exercices_payes_10a": 0,
    "exercices_consecutifs": 1,
    "baisses": [],
    "nb_baisses": 0,
@@ -3594,7 +3594,7 @@
   "cours": 38000.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2018-05-03",
@@ -3619,7 +3619,7 @@
    "dernier_montant_net": 2127.0,
    "derniere_date_paiement": "2026-07-30",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 7,
+   "exercices_payes_10a": 6,
    "exercices_consecutifs": 2,
    "baisses": [
     {
@@ -3730,7 +3730,7 @@
   "cours": 17000.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-06-22",
@@ -3881,7 +3881,7 @@
   "cours": 7855.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-06-25",
@@ -3906,7 +3906,7 @@
    "dernier_montant_net": 570.0,
    "derniere_date_paiement": "2026-08-06",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 10,
+   "exercices_payes_10a": 9,
    "exercices_consecutifs": 11,
    "baisses": [
     {
@@ -4047,7 +4047,7 @@
   "cours": 7800.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-05-17",
@@ -4183,7 +4183,7 @@
   "cours": 2275.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-01-22",
@@ -4260,7 +4260,7 @@
   "cours": 21950.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2020-12-23",
@@ -4285,7 +4285,7 @@
    "dernier_montant_net": 1707.2,
    "derniere_date_paiement": "2026-08-13",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 6,
+   "exercices_payes_10a": 5,
    "exercices_consecutifs": 5,
    "baisses": [
     {
@@ -4423,7 +4423,7 @@
   "cours": 3160.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-06-28",
@@ -4448,7 +4448,7 @@
    "dernier_montant_net": 158.827,
    "derniere_date_paiement": "2026-08-31",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 10,
+   "exercices_payes_10a": 9,
    "exercices_consecutifs": 10,
    "baisses": [
     {
@@ -4582,7 +4582,7 @@
   "cours": 52380.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2014-08-01",
@@ -4607,24 +4607,6 @@
   "annonces": [
    {
     "date": "2026-12-01",
-    "titre": "Communiqué - Déclaration de franchissement de seuil UNILEVER CI - AMBITION INTERNATIONAL LIMITED",
-    "rubrique": "communique",
-    "type": "seuil",
-    "important": true,
-    "url": "https://www.brvm.org/sites/default/files/20261130_-_communique_-_declarations_de_franchissement_de_seuil_unilever_ci_-_ambition_international_limited_1.pdf",
-    "ticker": "UNLC"
-   },
-   {
-    "date": "2026-12-01",
-    "titre": "Communiqué - Déclaration de franchissement de seuil UNILEVER CI - ASPIRATION HOLDING LIMITED",
-    "rubrique": "communique",
-    "type": "seuil",
-    "important": true,
-    "url": "https://www.brvm.org/sites/default/files/20261130_-_communique_-_declarations_de_franchissement_de_seuil_unilever_ci_-_aspiration_holding_limited.pdf",
-    "ticker": "UNLC"
-   },
-   {
-    "date": "2026-12-01",
     "titre": "Communiqué - Déclaration de franchissement de seuil UNILEVER CI - UNILEVER OVERSEAS HOLDINGS LIMITED",
     "rubrique": "communique",
     "type": "seuil",
@@ -4639,6 +4621,24 @@
     "type": "seuil",
     "important": true,
     "url": "https://www.brvm.org/sites/default/files/20261130_-_communique_-_declarations_de_franchissement_de_seuil_unilever_ci_-_sdtm_ci.pdf",
+    "ticker": "UNLC"
+   },
+   {
+    "date": "2026-12-01",
+    "titre": "Communiqué - Déclaration de franchissement de seuil UNILEVER CI - AMBITION INTERNATIONAL LIMITED",
+    "rubrique": "communique",
+    "type": "seuil",
+    "important": true,
+    "url": "https://www.brvm.org/sites/default/files/20261130_-_communique_-_declarations_de_franchissement_de_seuil_unilever_ci_-_ambition_international_limited_1.pdf",
+    "ticker": "UNLC"
+   },
+   {
+    "date": "2026-12-01",
+    "titre": "Communiqué - Déclaration de franchissement de seuil UNILEVER CI - ASPIRATION HOLDING LIMITED",
+    "rubrique": "communique",
+    "type": "seuil",
+    "important": true,
+    "url": "https://www.brvm.org/sites/default/files/20261130_-_communique_-_declarations_de_franchissement_de_seuil_unilever_ci_-_aspiration_holding_limited.pdf",
     "ticker": "UNLC"
    },
    {
@@ -4662,7 +4662,7 @@
   "cours": 2320.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-07-01",
@@ -4687,7 +4687,7 @@
    "dernier_montant_net": 60.75,
    "derniere_date_paiement": "2022-07-29",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 5,
+   "exercices_payes_10a": 4,
    "exercices_consecutifs": 2,
    "baisses": [
     {
@@ -4799,7 +4799,7 @@
   "cours": 8050.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-06-28",
@@ -4824,7 +4824,7 @@
    "dernier_montant_net": 450.0,
    "derniere_date_paiement": "2026-06-01",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 10,
+   "exercices_payes_10a": 9,
    "exercices_consecutifs": 11,
    "baisses": [
     {
@@ -4977,7 +4977,7 @@
   "cours": 42190.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-07-01",
@@ -5124,7 +5124,7 @@
   "cours": 3950.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-06-25",
@@ -5149,7 +5149,7 @@
    "dernier_montant_net": 450.0,
    "derniere_date_paiement": null,
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 1,
+   "exercices_payes_10a": 0,
    "exercices_consecutifs": 1,
    "baisses": [],
    "nb_baisses": 0,
@@ -5195,7 +5195,7 @@
   "cours": 7800.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-06-18",
@@ -5220,7 +5220,7 @@
    "dernier_montant_net": 397.0,
    "derniere_date_paiement": "2026-04-23",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 10,
+   "exercices_payes_10a": 9,
    "exercices_consecutifs": 10,
    "baisses": [
     {
@@ -5349,7 +5349,7 @@
   "cours": 33840.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-05-05",
@@ -5374,7 +5374,7 @@
    "dernier_montant_net": 900.0,
    "derniere_date_paiement": "2026-06-19",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 7,
+   "exercices_payes_10a": 6,
    "exercices_consecutifs": 3,
    "baisses": [
     {
@@ -5491,7 +5491,7 @@
   "cours": 2900.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-07-01",
@@ -5516,7 +5516,7 @@
    "dernier_montant_net": 145.3214,
    "derniere_date_paiement": "2026-06-15",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 10,
+   "exercices_payes_10a": 9,
    "exercices_consecutifs": 10,
    "baisses": [
     {
@@ -5674,7 +5674,7 @@
   "cours": 6705.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-06-24",
@@ -5699,7 +5699,7 @@
    "dernier_montant_net": 305.04,
    "derniere_date_paiement": "2026-06-03",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 6,
+   "exercices_payes_10a": 5,
    "exercices_consecutifs": 3,
    "baisses": [
     {
@@ -5817,7 +5817,7 @@
   "cours": 70.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-07-01",
@@ -5933,7 +5933,7 @@
   "cours": 3205.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-02-22",
@@ -6037,7 +6037,7 @@
   "cours": 10110.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 347,
   "premiere_seance": "2025-04-28",
@@ -6127,7 +6127,7 @@
   "cours": 4080.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 438,
   "premiere_seance": "2024-12-13",
@@ -6227,7 +6227,7 @@
   "cours": 9850.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-06-28",
@@ -6375,7 +6375,7 @@
   "cours": 5350.0,
   "date_cours": "2026-09-18",
   "source_cours": "archive",
-  "seances_ecoulees": 74,
+  "seances_ecoulees": 75,
   "perime": true,
   "profondeur_historique": 1300,
   "premiere_seance": "2021-06-28",
@@ -6400,7 +6400,7 @@
    "dernier_montant_net": 209.25,
    "derniere_date_paiement": "2025-06-03",
    "prochaine_date_ex": null,
-   "exercices_payes_10a": 9,
+   "exercices_payes_10a": 8,
    "exercices_consecutifs": 9,
    "baisses": [
     {
